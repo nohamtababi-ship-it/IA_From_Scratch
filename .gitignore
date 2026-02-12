@@ -1,0 +1,7 @@
+# Dossiers de build
+bin/
+obj/
+
+# Fichiers du projet Code::Blocks
+*.depend
+*.layout
