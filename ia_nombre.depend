@@ -1,0 +1,47 @@
+# depslib dependency file v1.0
+1769386296 source:c:\users\nonot\documents\c++\ia_nombre\src\main.cpp
+	<iostream>
+	"../include/ia.h"
+
+1769385921 source:c:\users\nonot\documents\c++\ia_nombre\src\commandeentrainement.cpp
+	"../include/ia.h"
+	"../include/commandeentrainement.h"
+	<cmath>
+	<random>
+
+1769383846 c:\users\nonot\documents\c++\ia_nombre\include\commandeentrainement.h
+	<vector>
+	<fstream>
+	<iostream>
+
+1769384012 c:\users\nonot\documents\c++\ia_nombre\include\ia.h
+	<vector>
+	<string>
+	"commandeentrainement.h"
+
+1769386424 source:c:\users\nonot\documents\c++\ia_nombre\src\ia.cpp
+	"../include/ia.h"
+
+1769385921 source:c:\users\nonot\documents\but\s1\c++\ia_nombre\src\commandeentrainement.cpp
+	"../include/ia.h"
+	"../include/commandeentrainement.h"
+	<cmath>
+	<random>
+
+1769384012 c:\users\nonot\documents\but\s1\c++\ia_nombre\include\ia.h
+	<vector>
+	<string>
+	"commandeentrainement.h"
+
+1769383846 c:\users\nonot\documents\but\s1\c++\ia_nombre\include\commandeentrainement.h
+	<vector>
+	<fstream>
+	<iostream>
+
+1769386424 source:c:\users\nonot\documents\but\s1\c++\ia_nombre\src\ia.cpp
+	"../include/ia.h"
+
+1769386449 source:c:\users\nonot\documents\but\s1\c++\ia_nombre\src\main.cpp
+	<iostream>
+	"../include/ia.h"
+
